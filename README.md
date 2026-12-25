@@ -16,6 +16,8 @@
 > **Made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[Hi3DGen Image to 3D Mesh Generator App: 1-Click Windows & Cloud](https://www.patreon.com/posts/130766890)**
 >
 > Not a member, or want to use it in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Built on: [Stable-X/Stable3DGen](https://github.com/Stable-X/Stable3DGen)
 
 Hi3DGen first draws a normal map of your picture and then builds the 3D shape from it. This middle step keeps folds, engravings and sharp edges that other image to 3D models tend to smooth away. The app creates the shape only, without a colour texture.
 
