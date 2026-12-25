@@ -1,3 +1,83 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# Hi3DGen App: Turn an Image Into a Detailed 3D Mesh Locally
+
+**Create UV-unwrapped OBJ, GLB, PLY and STL meshes from one picture, several views or a whole folder with the SECourses Hi3DGen app for NVIDIA GPUs.**
+
+<a href="https://www.patreon.com/posts/130766890"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="Hi3DGen Image to 3D Mesh Generator App: 1-Click Windows &amp; Cloud"></a>
+<a href="https://furkangozukara.com/apps/hi3dgen-image-to-3d-mesh-generator-app-1-click-windows-cloud/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=HjbD20B2C1g"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **Made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[Hi3DGen Image to 3D Mesh Generator App: 1-Click Windows & Cloud](https://www.patreon.com/posts/130766890)**
+>
+> Not a member, or want to use it in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+
+Hi3DGen first draws a normal map of your picture and then builds the 3D shape from it. This middle step keeps folds, engravings and sharp edges that other image to 3D models tend to smooth away. The app creates the shape only, without a colour texture.
+
+This repository is the SECourses app for the model. On an RTX 5090 our dwarf example became a mesh of 344,622 faces in 1 minute. The Patreon installer sets up everything on Windows, RunPod or Massed Compute, and the app then works offline.
+
+## What you get
+
+- One image, 2 to 8 views of the same object, or a folder in one batch
+- Every result saved as OBJ, GLB, PLY and STL together with its normal map
+- Four images took 1 minute 42 seconds as a batch, against 4 minutes 8 seconds one at a time (RTX 5090)
+- Polygon slider from 5 to 100%, presets and a parameter guide inside the app
+- Cancel at any point, also in the middle of UV unwrapping
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=HjbD20B2C1g"><img src="https://img.youtube.com/vi/HjbD20B2C1g/maxresdefault.jpg" width="100%" alt="Hi3DGen: Turn One Image Into a Detailed 3D Mesh - Full Tutorial With a One-Click App"></a><br><a href="https://www.youtube.com/watch?v=HjbD20B2C1g"><b>Hi3DGen: Turn One Image Into a Detailed 3D Mesh - Full Tutorial With a One-Click App</b></a><br><a href="https://furkangozukara.com/videos/hi3dgen-full-tutorial-with-ultra-advanced-app-to-generate-the-very/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [Hi3DGen Image to 3D Mesh Generator App: 1-Click Windows & Cloud](https://furkangozukara.com/apps/hi3dgen-image-to-3d-mesh-generator-app-1-click-windows-cloud/): Hi3DGen turns a single image into a detailed, UV-unwrapped 3D mesh on your own PC; on an RTX 5090 our dwarf example became a 344,622-face mesh in 1 minute.
+- [Image to 3D Model with Local AI: Pixal3D vs TRELLIS.2 Tested](https://furkangozukara.com/guides/image-to-3d-model-ai-local/): Turn one photo into a 3D model on your own GPU: Pixal3D vs TRELLIS.2 in ComfyUI and our Hi3DGen app, tested with times, VRAM, print fixes and texturing.
+- [Image to 3D Generation Apps](https://furkangozukara.com/topics/image-to-3d/): Generate 3D meshes from images: TRELLIS, TRELLIS 2, Hi3DGen, Hunyuan3D, TripoSR, TripoSF and SAM 3D Objects, with installers and tutorials.
+- [Blender Full Course: 3D Modeling, Materials, Rendering & Animation (14 Lectures)](https://furkangozukara.com/playlists/blender-full-course-3d-modeling-materials-rendering-animation-14/): Learn Blender from zero with this free 14-lecture full course: 3D modeling, sculpting, materials, UVs, lighting, rendering, Geometry Nodes, rigging.
+- [Best Local AI Image Upscaler: SeedVR2, SUPIR, Upscayl Tested](https://furkangozukara.com/guides/best-ai-image-upscaler-local/): Two photos and two screenshots on one RTX 5090: SeedVR2 kept photos closest, UltraSharpV2 every letter, Upscayl is the easy app. Free steps, times, VRAM.
+
+## 🧩 Related SECourses apps and posts
+
+- **[TRELLIS 2 App: Image to 3D Mesh & Texture With UniRig Auto Rigging](https://www.patreon.com/posts/147686623)**: Microsoft TRELLIS 2 premium app generates top quality 3D models with mesh and texture from images, with libraries precompiled for RTX 1000 to 5000 series GPUs. ([guide](https://furkangozukara.com/apps/trellis-2-app-image-to-3d-mesh-texture-with-unirig-auto-rigging/))
+- **[TRELLIS Image to 3D: 1-Click Installers With Multi-Image Input](https://www.patreon.com/posts/117470976)**: TRELLIS V10 turns one image or 2 to 4 views of an object into a textured GLB mesh, a Gaussian splat PLY and an MP4 turntable preview, with low VRAM presets. ([guide](https://furkangozukara.com/apps/trellis-image-to-3d-1-click-installers-with-multi-image-input/))
+- **[SAM 3D Objects Gradio App: 1-Click Image to 3D for Windows & Cloud](https://www.patreon.com/posts/144931360)**: Meta SAM 3D Objects Gradio app reconstructs full 3D shape, texture and layout from one image; a 30 MP image takes under 1 minute on RTX 5090. ([guide](https://furkangozukara.com/apps/sam-3d-objects-gradio-app-1-click-image-to-3d-for-windows-cloud/))
+- **[Hi3DGen Full Tutorial: Image to 3D Mesh Generation on Windows & Cloud](https://www.patreon.com/posts/130819578)**: Hi3DGen generates detailed 3D meshes from static images, better than TRELLIS and Hunyuan3D-2.0; the tutorial shows install, presets and batch processing. ([guide](https://furkangozukara.com/apps/hi3dgen-full-tutorial-image-to-3d-mesh-generation-on-windows-cloud/))
+
+## ❓ Questions and answers
+
+**Where do I download the Hi3DGen app?**
+
+The installer zip is attached to the [Hi3DGen post on Patreon](https://www.patreon.com/posts/130766890). It downloads about 7 GB of models at the end of the setup.
+
+**Can I use Hi3DGen meshes in Blender or for 3D printing?**
+
+Yes. Open the GLB or OBJ file in Blender, and use the STL file in your slicer.
+
+**Does Hi3DGen create textures?**
+
+No, it creates geometry with UVs. For a mesh with colours and materials use our [TRELLIS 2 app](https://www.patreon.com/posts/147686623).
+
+**What kind of picture gives the best 3D mesh?**
+
+A sharp picture of one object. The tutorial recommends upscaling small pictures to about 1024 pixels first.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+<!-- SECOURSES:END -->
+
 # This repo is only for SECourses Patreon supporters you are not allowed to use
 
 # Hi3DGen: Bridging the Gap Between 2D Images and High-Fidelity 3D Models
